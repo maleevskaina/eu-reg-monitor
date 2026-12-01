@@ -1,6 +1,85 @@
 {
- "generated_at": "30 Nov 2026, 16:56 UTC",
+ "generated_at": "01 Dec 2026, 23:53 UTC",
  "items": [
+  {
+   "id": "7261810b54961219",
+   "url": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
+   "title": "GDPRhub Academy: noyb launches GDPR learning platform",
+   "summary": "Today, noyb is launching GDPRhub Academy: a brand-new data protection learning platform created by professionals, for professionals. With over six hours of video courses, a comprehensive legal commentary and quizzes for each lesson, it delivers a distinctive European learning experience that stays close to the law. Building on the success of GDPRhub ( noyb’s free and public GDPR decision…",
+   "published": "2026-12-01",
+   "source_id": "noyb",
+   "source_name": "noyb – European Center for Digital Rights",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "5074d5e0f5db0ad2",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/",
+   "title": "Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services",
+   "summary": "On Tuesday, Trade Committee MEPs backed a new digital trade agreement with South Korea, aiming to make online trade easier, safer and more predictable. Committee on International Trade Source: © European Union, 2026 - EP",
+   "published": "2026-12-01",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "5ec18e6b914522af",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49182/",
+   "title": "Press release - EP President and group leaders in Vilnius ahead of Lithuania’s presidency",
+   "summary": "In Vilnius, President Metsola and political group leaders discussed priorities and laid the groundwork for strong cooperation ahead of Lithuania’s Council presidency. Source: © European Union, 2026 - EP",
+   "published": "2026-12-01",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "d50bb222fb8081d9",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards",
+   "title": "New Opinion: EU-Interpol cooperation requires effective safeguards",
+   "summary": "New Opinion: EU-Interpol cooperation requires effective safeguards ileanjoh Mon, 11/30/2026 - 06:47 23 NOV 2026 The EDPS has issued an Opinion on the proposed cooperation agreement between the EU and the International Criminal Police Organisation (Interpol). Read the press release 1 Read the Opinion",
+   "published": "2026-11-30",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "b1ecca92ada84526",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai",
+   "title": "Blog post on our collaboration with Oxford’s Institute for Ethics in AI",
+   "summary": "Blog post on our collaboration with Oxford’s Institute for Ethics in AI ileanjoh Mon, 11/30/2026 - 06:34 23 NOV 2026 Read the latest blog post by Secretary-General Leonardo Cervera Navas. 1 Read more",
+   "published": "2026-11-30",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "AI"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "90ffcb686f6bec1d",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+   "title": "New EDPS Newsletter out now",
+   "summary": "New EDPS Newsletter out now ileanjoh Mon, 11/30/2026 - 06:24 26 NOV 2026 Check out our latest newsletter, with updates on protecting children online, data exchanges with Interpol and the US, and a new collaboration with the University of Oxford bringing philosophy to AI policy. 1 Read more",
+   "published": "2026-11-30",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy",
+    "AI"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
   {
    "id": "3a78e8e8e101706a",
    "url": "https://www.europarl.europa.eu/news/en/press-room/20261125IPR49089/",
@@ -13,6 +92,19 @@
     "Other"
    ],
    "first_seen": "2026-11-30T16:56:27+00:00"
+  },
+  {
+   "id": "540fda63612a5612",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper",
+   "title": "Human Intervention Checklist Helper",
+   "summary": "Human Intervention Checklist Helper francesco Fri, 11/27/2026 - 14:40 30 OCT 2026 The EDPS has published the Human Intervention Checklist Helper, a tool that digitalises the checklist published the EDPS in May 2026. This is a fully local tool that lets you record and document how human intervention measures are implemented, or planned, for a specific ADM system. 1 Read more",
+   "published": "2026-11-27",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
   },
   {
    "id": "63d703d97bee6d25",
@@ -195,6 +287,19 @@
     "Privacy"
    ],
    "first_seen": "2026-11-26T15:17:47+00:00"
+  },
+  {
+   "id": "ad32f1043d630b53",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+   "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+   "summary": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam francesco Tue, 11/24/2026 - 10:31 24 NOV 2026 The 59th meeting of the EDPS–DPO network was held on 24 November 2026 in Amsterdam. Kindly hosted by the European Medicines Agency (for which we are very grateful!), the meeting brought together data protection officers (DPOs) from across the EU institutions, bodies,…",
+   "published": "2026-11-24",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
   },
   {
    "id": "fa9999f288aed550",
@@ -393,6 +498,33 @@
    "first_seen": "2026-11-23T15:59:06+00:00"
   },
   {
+   "id": "7351ee8ba66affce",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable",
+   "title": "Data Protection Day 2027: Protecting the vulnerable",
+   "summary": "Data Protection Day 2027: Protecting the vulnerable miriam Mon, 11/16/2026 - 15:54 16 NOV 2026 Data Protection Day celebrates the signing of Convention 108, the first legally binding international treaty protecting privacy. To mark the occasion, we are co-organising a one-day conference with the Council of Europe. As AI and other digital technologies become part of everyday public and private…",
+   "published": "2026-11-16",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy",
+    "AI"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
+   "id": "5572e13379426c91",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
+   "title": "EDPS publishes Opinion on EU KIDS Act",
+   "summary": "EDPS publishes Opinion on EU KIDS Act francesco Fri, 11/13/2026 - 11:03 13 NOV 2026 On 17 September 2026, the European Commission presented its proposal for the EU KIDS Act (‘EU Keeping Internet Digital Spaces Accountable and Trustworthy’). In its Opinion published on 12 November, the European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children…",
+   "published": "2026-11-13",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
    "id": "48dbd3a8c2fb7cf1",
    "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
    "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
@@ -404,6 +536,20 @@
     "Privacy"
    ],
    "first_seen": "2026-11-23T15:59:06+00:00"
+  },
+  {
+   "id": "6a3c75e20949cdbc",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/techsonar-2026-2027",
+   "title": "TechSonar 2026-2027",
+   "summary": "TechSonar 2026-2027 francesco Wed, 11/11/2026 - 13:23 13 NOV 2026 The new TechSonar is out! The new edition covers Internet of Bodies, AI integration protocols, AI-based employee monitoring, digital content provenance and authenticity, online age assurance technologies, and post-quantum cryptography. The EDPS TechSonar is a foresight initiative that monitors emerging technologies and…",
+   "published": "2026-11-11",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "AI",
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
   },
   {
    "id": "898dc5aec7285d16",
@@ -419,6 +565,19 @@
    "first_seen": "2026-11-23T15:59:06+00:00"
   },
   {
+   "id": "3cfbff73152434ef",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-us-data-sharing",
+   "title": "New Opinion on EU-US data-sharing proposal",
+   "summary": "New Opinion on EU-US data-sharing proposal ileanjoh Thu, 10/29/2026 - 10:25 29 OCT 2026 The EDPS has issued an Opinion on the European Commission’s proposal for a EU-US Framework Agreement on reciprocal exchange of information for identity verification, screening and vetting. Read the press release Read the Opinion 0",
+   "published": "2026-10-29",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
+  },
+  {
    "id": "c699e2cecab92b1b",
    "url": "https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million",
    "title": "noyb win: French electronics retailer Fnac Darty fined €7 million",
@@ -430,6 +589,19 @@
     "Privacy"
    ],
    "first_seen": "2026-11-03T08:10:38+00:00"
+  },
+  {
+   "id": "a14e75c6403c9b54",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/personal-data-breaches-faqs-now-available",
+   "title": "Personal data breaches: FAQs now available",
+   "summary": "Personal data breaches: FAQs now available isalapal Wed, 10/28/2026 - 12:52 28 OCT 2026 The EDPS has published a FAQ on personal data breach notification, clarifying key aspects such as risk assessment, the use of the mandatory notification form, phased notifications, mitigation measures and communication to affected data subjects. The FAQ also provides practical guidance for controllers and…",
+   "published": "2026-10-28",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-01T23:53:22+00:00"
   },
   {
    "id": "f722e4fbc3155f58",
