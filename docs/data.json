@@ -1,6 +1,45 @@
 {
- "generated_at": "01 Dec 2026, 23:53 UTC",
+ "generated_at": "03 Dec 2026, 05:02 UTC",
  "items": [
+  {
+   "id": "cc87528a56abe334",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49177/",
+   "title": "Press release - Deal on new EU energy infrastructure rules to lower energy prices",
+   "summary": "The update of the TEN-E regulation is intended to boost security of energy supply, help lower prices for households and businesses, and contribute to the EU’s climate neutrality goals. Committee on Industry, Research and Energy Source: © European Union, 2026 - EP",
+   "published": "2026-12-02",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-03T05:02:18+00:00"
+  },
+  {
+   "id": "62cee6c0b3766963",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/",
+   "title": "Press release - Road safety: deal to revise the technical inspections rules for vehicles",
+   "summary": "On Wednesday night, EU co-legislators reached a provisional agreement on updating EU requirements for periodic tests and roadside inspections. Committee on Transport and Tourism Source: © European Union, 2026 - EP",
+   "published": "2026-12-02",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-03T05:02:18+00:00"
+  },
+  {
+   "id": "751f3bd15337e9d0",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+   "title": "International Organisations Workshop 2026: Supervisor's blog post",
+   "summary": "International Organisations Workshop 2026: Supervisor's blog post ileanjoh Wed, 12/02/2026 - 16:25 02 DEC 2026 The EDPS and the Council of Europe co-hosted the International Organisations Workshop in Strasbourg, 1–2 December, bringing together more than 60 international organisations. In a new blog post, Supervisor Wojciech Wiewiórowski reflects on the exchanges and explains why data protection…",
+   "published": "2026-12-02",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-03T05:02:18+00:00"
+  },
   {
    "id": "7261810b54961219",
    "url": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
