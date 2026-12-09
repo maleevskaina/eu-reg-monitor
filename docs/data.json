@@ -1,6 +1,19 @@
 {
- "generated_at": "08 Dec 2026, 16:44 UTC",
+ "generated_at": "09 Dec 2026, 18:58 UTC",
  "items": [
+  {
+   "id": "68c95dc531b2a077",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49247/",
+   "title": "Press release - Citizens want EU to invest more in strategic autonomy, poll shows",
+   "summary": "EU-wide survey data suggest that amid growing economic concerns, citizens are counting on greater EU support and a stronger budget to protect them in times of global instability. Source: © European Union, 2026 - EP",
+   "published": "2026-12-09",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-09T18:58:40+00:00"
+  },
   {
    "id": "c11b278fea67fe0c",
    "url": "https://www.europarl.europa.eu/news/en/press-room/20261208IPR49301/",
@@ -13,6 +26,20 @@
     "Other"
    ],
    "first_seen": "2026-12-08T16:44:12+00:00"
+  },
+  {
+   "id": "f7216c0942573e7f",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+   "title": "Data Protection Day 2027 - Protecting the vulnerable",
+   "summary": "Data Protection Day 2027 - Protecting the vulnerable miriam Mon, 12/07/2026 - 14:47 08 DEC 2026 Data Protection Day celebrates the signing of Convention 108, the first legally binding international treaty protecting privacy. To mark the occasion, we are co-organising a one-day conference with the Council of Europe. As AI and other digital technologies become part of everyday public and private…",
+   "published": "2026-12-07",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy",
+    "AI"
+   ],
+   "first_seen": "2026-12-09T18:58:40+00:00"
   },
   {
    "id": "2e4c3275fd63ed78",
