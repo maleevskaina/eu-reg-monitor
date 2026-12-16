@@ -1,6 +1,58 @@
 {
- "generated_at": "16 Dec 2026, 01:11 UTC",
+ "generated_at": "16 Dec 2026, 15:58 UTC",
  "items": [
+  {
+   "id": "b3db3dbacff99702",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323/",
+   "title": "Press release - EP TODAY",
+   "summary": "Wednesday 16 December 2026 Source: © European Union, 2026 - EP",
+   "published": "2026-12-16",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T15:58:45+00:00"
+  },
+  {
+   "id": "bd8167fb3e6ee188",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329/",
+   "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
+   "summary": "On Tuesday, MEPs adopted their position on new measures to accelerate the uptake of zero- and low-emission vehicles in corporate fleets. Committee on the Environment, Public Health and Food Safety Committee on Transport and Tourism Source: © European Union, 2026 - EP",
+   "published": "2026-12-16",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T15:58:45+00:00"
+  },
+  {
+   "id": "e61ad2c82ad75083",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/",
+   "title": "Press release - More trade with Indonesia, less dependence on China",
+   "summary": "On Wednesday, Parliament approved two major trade and investment agreements with Indonesia, as the EU seeks to diversify its economic ties. Committee on International Trade Source: © European Union, 2026 - EP",
+   "published": "2026-12-16",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T15:58:45+00:00"
+  },
+  {
+   "id": "61fecd7295552c7d",
+   "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+   "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+   "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State. The Opinion addresses scenarios in which…",
+   "published": "2026-12-16",
+   "source_id": "edpb",
+   "source_name": "European Data Protection Board",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-16T15:58:45+00:00"
+  },
   {
    "id": "911e4f27c0081ad2",
    "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
