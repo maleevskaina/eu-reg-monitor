@@ -1,6 +1,136 @@
 {
- "generated_at": "14 Dec 2026, 22:39 UTC",
+ "generated_at": "16 Dec 2026, 01:11 UTC",
  "items": [
+  {
+   "id": "911e4f27c0081ad2",
+   "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
+   "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
+   "summary": "Data Subject Rights Almost 8 years ago (!), noyb filed a relatively simple complaint against Amazon, because it failed to fully answer a user’s access request (Article 15 GDPR). What followed was absurd: Instead of deciding the case, the Luxembourg Data Protection Authority (DPA) repeatedly violated the users’ procedural rights – and ultimately refused to take any action against Amazon. The…",
+   "published": "2026-12-15",
+   "source_id": "noyb",
+   "source_name": "noyb – European Center for Digital Rights",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "94790b89c4aa3893",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322/",
+   "title": "Press release - EP TODAY",
+   "summary": "Tuesday 15 December 2026 Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "6c9f0a7760adac2a",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49331/",
+   "title": "Press release - European Parliament approves new law to combat child sexual abuse",
+   "summary": "To combat child sexual abuse crimes more effectively, an updated EU directive criminalises new technological offences and extends the limitation periods for prosecuting crimes. Committee on Civil Liberties, Justice and Home Affairs Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "5021b6da77a05db3",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330/",
+   "title": "Press release - New EU payment rules for better protection against fraud and hidden fees",
+   "summary": "On Tuesday, Parliament approved updated payment services rules to increase competition and protect consumers better against fraud, hidden fees and data breaches. Committee on Economic and Monetary Affairs Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "f5b196085a395fcc",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332/",
+   "title": "Press release - MEPs endorse Pablo Hernández de Cos for European Central Bank president",
+   "summary": "On Tuesday, MEPs endorsed the appointment of Pablo Hernández de Cos as the next president of the European Central Bank (ECB). Committee on Economic and Monetary Affairs Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "9ee2908449c3922f",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/",
+   "title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
+   "summary": "On Tuesday, Parliament adopted its position on revised CO2 emissions targets and incentives for clean vehicles made in the EU ahead of talks with EU governments. Committee on the Environment, Public Health and Food Safety Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "64e657401d94610b",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327/",
+   "title": "Press release - 2026 Sakharov Prize honours the International Criminal Court and its officials",
+   "summary": "European Parliament President Roberta Metsola presented the award to representatives of the International Criminal Court (ICC) on Tuesday. Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "2b828b8a11bc23e5",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+   "title": "Press release - Simplifying obligations on packaging waste management for small producers",
+   "summary": "On Tuesday, MEPs approved exemptions from packaging waste authorised representative rules to benefit small operators within the EU single market. Committee on the Environment, Public Health and Food Safety Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "7cf654387b49a5fc",
+   "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333/",
+   "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+   "summary": "Following substantial reforms since Hungary’s April 2026 elections, MEPs say the Article 7 procedure they initiated in 2018, to protect the EU’s core values, is no longer warranted. Committee on Civil Liberties, Justice and Home Affairs Source: © European Union, 2026 - EP",
+   "published": "2026-12-15",
+   "source_id": "europarl",
+   "source_name": "European Parliament – Press releases",
+   "areas": [
+    "Other"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
+  {
+   "id": "7a0eeac501bfbc1a",
+   "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+   "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+   "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 13 (Information to be provided where…",
+   "published": "2026-12-15",
+   "source_id": "edpb",
+   "source_name": "European Data Protection Board",
+   "areas": [
+    "Privacy"
+   ],
+   "first_seen": "2026-12-16T01:11:55+00:00"
+  },
   {
    "id": "7e42a182722cadd0",
    "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49320/",
