@@ -1,6 +1,20 @@
 {
- "generated_at": "22 Dec 2026, 12:42 UTC",
+ "generated_at": "23 Dec 2026, 12:19 UTC",
  "items": [
+  {
+   "id": "88ea84fa00679970",
+   "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
+   "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
+   "summary": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project ileanjoh Mon, 12/21/2026 - 12:39 22 DEC 2026 The EDPS has closed its first AI regulatory sandbox pilot project and published its Exit Report. The report sets out findings on bias detection, risk management, human oversight, fundamental rights impact assessment and data protection. These findings are relevant for future…",
+   "published": "2026-12-21",
+   "source_id": "edps",
+   "source_name": "European Data Protection Supervisor",
+   "areas": [
+    "Privacy",
+    "AI"
+   ],
+   "first_seen": "2026-12-23T12:19:22+00:00"
+  },
   {
    "id": "cc7a0bc2c14c9a91",
    "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
